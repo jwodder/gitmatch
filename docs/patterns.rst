@@ -4,7 +4,7 @@ Patterns
 ========
 
 The pattern language used by ``gitmatch`` is intended to match that of Git's
-`gitignore(5)`__ as of v2.36.1, including the undocumented features (mainly
+`gitignore(5)`__ as of v2.52.0, including the undocumented features (mainly
 involving character classes) present in Git's code.
 
 __ https://git-scm.com/docs/gitignore
@@ -41,7 +41,7 @@ Specifically:
 
 - ``/**/`` matches zero or more intervening ``/``-separated path components;
   e.g., ``foo/**/bar`` matches ``foo/bar``, ``foo/gnusto/bar``,
-  ``foo/gnusto/cleesh/bar``, etc, but not ``fooxbar``.  Any following ``**/``
+  ``foo/gnusto/cleesh/bar``, etc., but not ``fooxbar``.  Any following ``**/``
   (e.g., as in ``foo/**/**/**/bar``) are redundant.
 
 - ``**`` in any other context is the same as ``*``
